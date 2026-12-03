@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Care · 더케이플로라 · 세종시 고운동 꽃집</title>
+<meta name="description" content="꽃을 오래 보는 방법. 더케이플로라.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="bar">
+  <nav class="nav" id="nav" aria-label="메뉴">
+    <a href="../">About</a>
+    <a href="../atelier/">Atelier</a>
+    <a href="../collection/">Collection</a>
+    <a href="../space/">Space &amp; Kits</a>
+    <a href="../season/">Season</a>
+    <a href="./" aria-current="page">Care</a>
+  </nav>
+  <a class="mark" href="../" aria-label="더케이플로라 첫 화면">The K Flora</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <a class="btn" href="https://map.naver.com/p/entry/place/1669992874?c=17.92,0,0,0,dh&amp;placePath=%2Fticket%3FbookmarkId%3D3998142924%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612031013%26locale%3Dko%26svcName%3Dmap_pcv5" target="_blank" rel="noopener">예약 · 주문</a>
+</header>
+
+<main id="main">
+  <section class="page-head" aria-labelledby="page-title">
+    <h1 id="page-title" class="page-title">Care</h1>
+    <p class="page-lead">꽃을 오래 보는 방법입니다. 꽃을 건넬 때 말씀드리는 내용과 같습니다.</p>
+  </section>
+
+  <section class="page-body care-grid" aria-label="꽃 오래 보는 법">
+    <figure class="care-photo"><img src="../img/care-1.jpg" alt="유리 화병에 꽂은 흰 꽃과 연보라 꽃" width="1448" height="2000"></figure>
+    <div class="care-text">
+      <ol class="rows care-rows">
+        <li><h3>받으면 먼저</h3><p>포장을 풀고 줄기 끝을 사선으로 1 ~ 2cm 자른 뒤 깨끗한 물에 꽂아 주세요.</p></li>
+        <li><h3>물 갈아 주기</h3><p>물은 하루나 이틀에 한 번 갈아 주세요. 꽃병도 함께 헹구면 오래 갑니다. 물에 잠기는 잎은 떼어 주세요.</p></li>
+        <li><h3>두는 곳</h3><p>직사광선, 에어컨과 난방 바람이 닿는 곳은 피해 주세요. 과일 가까이도 좋지 않습니다.</p></li>
+        <li><h3>시든 꽃 빼기</h3><p>시든 꽃은 바로 빼 주세요. 줄기 끝을 다시 조금 자르면 남은 꽃이 더 오래 갑니다.</p></li>
+        <li><h3>꽃바구니</h3><p>물을 머금는 받침이 있는 꽃바구니는 받침이 마르지 않게 물을 조금씩 부어 주세요.</p></li>
+      </ol>
+      <p class="care-note">꽃 종류와 집 안 환경에 따라 달라질 수 있습니다. 궁금한 점은 <a href="tel:+82-507-1362-5864">0507-1362-5864</a> 로 물어봐 주세요.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p class="foot-mark">The K Flora</p>
+  <nav class="foot-nav" aria-label="바닥 메뉴">
+    <a href="../">About</a><a href="../atelier/">Atelier</a><a href="../collection/">Collection</a><a href="../space/">Space &amp; Kits</a><a href="../season/">Season</a><a href="../care/">Care</a><a href="https://map.naver.com/p/entry/place/1669992874?c=17.92,0,0,0,dh&amp;placePath=%2Fticket%3FbookmarkId%3D3998142924%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612031013%26locale%3Dko%26svcName%3Dmap_pcv5" target="_blank" rel="noopener">Reservation</a>
+  </nav>
+  <p class="foot-info">세종시 고운동 꽃집 더케이플로라 · 세종특별자치시 마음안1로 155 성진프라자 1층 101호 · <a href="tel:+82-507-1362-5864">0507-1362-5864</a></p>
+  <p class="foot-legal">© 2026 더케이플로라</p>
+</footer>
+
+<script>
+/* 휴대폰 · 태블릿에서만 메뉴를 접는다(누르면 열림 · 움직임 없음) */
+(function () {
+  var bar = document.querySelector('.bar'), btn = document.querySelector('.menu-btn');
+  if (!bar || !btn) return;
+  document.documentElement.classList.add('js');
+  btn.addEventListener('click', function () {
+    var open = bar.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Close' : 'Menu';
+  });
+})();
+</script>
+</body>
+</html>

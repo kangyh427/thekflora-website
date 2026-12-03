@@ -179,3 +179,78 @@ ol, ul { list-style: none; }
   .visit-act { grid-column: auto; }
   .hours div { grid-template-columns: 92px 1fr; }
 }
+
+/* ---------- 메뉴 화면(Atelier · Collection · Space & Kits · Season · Care) ---------- */
+.page-head { padding: 64px var(--m) 0; }
+.page-title { font-family: var(--serif-en); font-weight: 400; font-size: calc(var(--t-head) * 1.9); line-height: 1; letter-spacing: 0.01em; }
+.page-lead { margin-top: 24px; max-width: 32em; color: var(--soft); font-size: var(--t-lead); line-height: 1.7; }
+.page-body { padding: 64px var(--m) var(--section); }
+.page-end { margin-top: 80px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; color: var(--soft); }
+.page-end p { flex: 1 1 100%; }
+.page-end a:not(.btn) { text-underline-offset: 0.35em; text-decoration-thickness: 1px; }
+
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px 20px; }
+.gallery img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: var(--panel); }
+.gallery h3 { font-weight: 400; font-size: 1.125rem; line-height: 1.5; margin-top: 16px; }
+.gallery p { font-size: var(--t-small); color: var(--soft); line-height: 1.75; margin-top: 4px; }
+
+.products { display: grid; grid-template-columns: 1fr 1fr; gap: 72px 24px; }
+.product img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: var(--panel); }
+.product h3 { font-weight: 300; font-size: calc(var(--t-head) * 0.8); line-height: 1.4; margin-top: 20px; }
+.product .price { color: var(--accent); margin-top: 6px; }
+.product .desc { color: var(--soft); margin-top: 10px; max-width: 28em; }
+
+.soon { display: grid; place-items: center; aspect-ratio: 16 / 7; background: var(--panel); border: 1px dashed var(--line); color: var(--soft); margin-bottom: 72px; }
+
+.sect { display: grid; grid-template-columns: repeat(12, 1fr); gap: 0 24px; padding: 48px 0; border-top: 1px solid var(--line); }
+.sect:first-child, .soon + .sect { border-top: 0; padding-top: 0; }
+.sect-title { grid-column: 1 / 5; font-weight: 300; font-size: calc(var(--t-head) * 0.8); line-height: 1.45; }
+.sect-body { grid-column: 5 / 12; display: grid; gap: 14px; justify-items: start; max-width: 36em; }
+.sect-body p { color: var(--ink); }
+.sect-body a:not(.btn) { text-underline-offset: 0.35em; text-decoration-thickness: 1px; }
+.faq { gap: 28px; }
+.faq dt { color: var(--accent); font-size: var(--t-lead); line-height: 1.5; }
+.faq dd { margin-top: 6px; color: var(--ink); }
+
+.notice { display: grid; grid-template-columns: repeat(12, 1fr); gap: 0 24px; background: var(--panel); padding: 48px; margin-bottom: 72px; align-items: center; }
+.notice-text { grid-column: 1 / 8; display: grid; gap: 14px; justify-items: start; }
+.notice-label { font-size: var(--t-small); letter-spacing: 0.08em; color: var(--accent); }
+.notice-main { font-size: var(--t-lead); line-height: 1.6; }
+.notice-act { margin-top: 10px; }
+.notice-photo { grid-column: 9 / 13; aspect-ratio: 4 / 5; overflow: hidden; }
+.notice-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+
+.care-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 0 24px; align-items: start; }
+.care-photo { grid-column: 1 / 6; aspect-ratio: 4 / 5; overflow: hidden; background: var(--panel); }
+.care-photo img { width: 100%; height: 100%; object-fit: cover; }
+.care-text { grid-column: 7 / 13; }
+.care-rows { grid-column: auto; gap: 36px; }
+.care-note { margin-top: 56px; color: var(--soft); max-width: 30em; }
+.care-note a { text-underline-offset: 0.35em; text-decoration-thickness: 1px; }
+
+@media (max-width: 1000px) {
+  .sect-title { grid-column: 1 / 5; }
+  .sect-body { grid-column: 5 / 13; }
+  .notice { padding: 36px; }
+  .notice-text { grid-column: 1 / 8; }
+  .notice-photo { grid-column: 8 / 13; }
+  .care-photo { grid-column: 1 / 6; }
+  .care-text { grid-column: 6 / 13; }
+}
+@media (max-width: 700px) {
+  .page-head { padding-top: 40px; }
+  .page-body { padding-top: 44px; }
+  .gallery { grid-template-columns: 1fr 1fr; gap: 36px 12px; }
+  .gallery h3 { font-size: 1rem; }
+  .gallery li:first-child { grid-column: 1 / 3; }
+  .products { grid-template-columns: 1fr; gap: 56px; }
+  .soon { aspect-ratio: 4 / 3; margin-bottom: 48px; }
+  .sect { display: block; padding: 40px 0; }
+  .sect-title { margin-bottom: 20px; }
+  .notice { display: block; padding: 28px 20px; margin-bottom: 48px; }
+  .notice-photo { margin-top: 28px; }
+  .care-grid { display: block; }
+  .care-text { margin-top: 40px; }
+  .care-note { margin-top: 40px; }
+  .page-end { margin-top: 56px; }
+}

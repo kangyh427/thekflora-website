@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Space &amp; Kits · 더케이플로라 · 세종시 고운동 꽃집</title>
+<meta name="description" content="더케이플로라 공간 장식 · 단체 키트 안내.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="bar">
+  <nav class="nav" id="nav" aria-label="메뉴">
+    <a href="../">About</a>
+    <a href="../atelier/">Atelier</a>
+    <a href="../collection/">Collection</a>
+    <a href="./" aria-current="page">Space &amp; Kits</a>
+    <a href="../season/">Season</a>
+    <a href="../care/">Care</a>
+  </nav>
+  <a class="mark" href="../" aria-label="더케이플로라 첫 화면">The K Flora</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <a class="btn" href="https://map.naver.com/p/entry/place/1669992874?c=17.92,0,0,0,dh&amp;placePath=%2Fticket%3FbookmarkId%3D3998142924%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612031013%26locale%3Dko%26svcName%3Dmap_pcv5" target="_blank" rel="noopener">예약 · 주문</a>
+</header>
+
+<main id="main">
+  <section class="page-head" aria-labelledby="page-title">
+    <h1 id="page-title" class="page-title">Space &amp; Kits</h1>
+    <p class="page-lead">공간에 놓는 꽃과 여럿이 함께 받는 단체 주문입니다.</p>
+  </section>
+
+  <section class="page-body" aria-label="공간 장식과 단체 키트">
+    <div class="soon" role="img" aria-label="사진 준비 중"><span>사진 준비 중</span></div>
+    <div class="sect">
+      <h2 class="sect-title">공간 장식</h2>
+      <div class="sect-body">
+        <p>놓일 곳에 맞춰 만드는 꽃입니다. 공간의 크기와 분위기, 필요한 날짜를 알려 주세요.</p>
+        <p>구성과 값은 말씀을 들은 뒤 안내해 드립니다.</p>
+      </div>
+    </div>
+    <div class="sect">
+      <h2 class="sect-title">단체 키트</h2>
+      <div class="sect-body">
+        <p>여럿이 같은 구성의 꽃을 받는 단체 주문입니다. 인원과 날짜, 받으실 곳을 알려 주세요.</p>
+        <p>구성과 값은 말씀을 들은 뒤 안내해 드립니다.</p>
+      </div>
+    </div>
+    <div class="sect">
+      <h2 class="sect-title">문의하기</h2>
+      <div class="sect-body">
+        <p>전화 <a href="tel:+82-507-1362-5864">0507-1362-5864</a> 또는 네이버 예약, 카카오톡으로 말씀해 주세요. 매일 10:00 ~ 21:00 (쉬는 시간 12:00 ~ 13:00 · 18:00 ~ 20:00).</p>
+        <a class="btn" href="https://map.naver.com/p/entry/place/1669992874?c=17.92,0,0,0,dh&amp;placePath=%2Fticket%3FbookmarkId%3D3998142924%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612031013%26locale%3Dko%26svcName%3Dmap_pcv5" target="_blank" rel="noopener">네이버 예약 열기</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p class="foot-mark">The K Flora</p>
+  <nav class="foot-nav" aria-label="바닥 메뉴">
+    <a href="../">About</a><a href="../atelier/">Atelier</a><a href="../collection/">Collection</a><a href="../space/">Space &amp; Kits</a><a href="../season/">Season</a><a href="../care/">Care</a><a href="https://map.naver.com/p/entry/place/1669992874?c=17.92,0,0,0,dh&amp;placePath=%2Fticket%3FbookmarkId%3D3998142924%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612031013%26locale%3Dko%26svcName%3Dmap_pcv5" target="_blank" rel="noopener">Reservation</a>
+  </nav>
+  <p class="foot-info">세종시 고운동 꽃집 더케이플로라 · 세종특별자치시 마음안1로 155 성진프라자 1층 101호 · <a href="tel:+82-507-1362-5864">0507-1362-5864</a></p>
+  <p class="foot-legal">© 2026 더케이플로라</p>
+</footer>
+
+<script>
+/* 휴대폰 · 태블릿에서만 메뉴를 접는다(누르면 열림 · 움직임 없음) */
+(function () {
+  var bar = document.querySelector('.bar'), btn = document.querySelector('.menu-btn');
+  if (!bar || !btn) return;
+  document.documentElement.classList.add('js');
+  btn.addEventListener('click', function () {
+    var open = bar.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Close' : 'Menu';
+  });
+})();
+</script>
+</body>
+</html>
