@@ -290,3 +290,30 @@ ol, ul { list-style: none; }
   .gallery { grid-template-columns: 1fr; gap: 40px; }
   .gallery li:first-child { grid-column: auto; }
 }
+
+/* ---------- 꽃 이야기(blog) ---------- */
+.post-list { display: grid; gap: 0; max-width: 44em; }
+.post-list li { padding: 32px 0; border-top: 1px solid var(--line); }
+.post-list li:last-child { border-bottom: 1px solid var(--line); }
+.post-list time { display: block; font-size: var(--t-small); color: var(--soft); letter-spacing: 0.04em; }
+.post-list h2 { font-weight: 400; font-size: var(--t-lead); line-height: 1.5; margin-top: 4px; }
+.post-list h2 a { text-decoration: none; }
+.post-list h2 a:hover { text-decoration: underline; text-underline-offset: 0.35em; text-decoration-thickness: 1px; }
+.post-list p { margin-top: 8px; color: var(--soft); }
+.post { padding: 64px var(--m) var(--section); }
+.post-inner { max-width: 38em; margin: 0 auto; }
+.post-date { font-size: var(--t-small); color: var(--soft); letter-spacing: 0.04em; }
+.post-title { font-weight: 300; font-size: var(--t-head); line-height: 1.4; margin: 8px 0 32px; word-break: keep-all; }
+.post-body { word-break: keep-all; }
+.post-body p { margin-top: 18px; }
+.post-body h2 { font-weight: 400; font-size: var(--t-lead); line-height: 1.5; color: var(--accent); margin-top: 48px; }
+.post-body ul { margin-top: 14px; padding-left: 1.2em; list-style: disc; }
+.post-body li { margin-top: 6px; }
+.post-shop { margin-top: 64px; padding: 28px; background: var(--panel); color: var(--soft); }
+.post-shop p + p { margin-top: 10px; }
+.post-shop a { text-underline-offset: 0.35em; text-decoration-thickness: 1px; }
+.post-back { display: inline-block; margin-top: 40px; }
+@media (max-width: 700px) {
+  .post { padding-top: 40px; }
+  .post-shop { padding: 22px 18px; }
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>꽃 이야기 · 더케이플로라 · 세종시 고운동 꽃집</title>
+<meta name="description" content="세종시 고운동 꽃집 더케이플로라의 꽃 이야기. 꽃다발 오래 보는 법 등 꽃을 고르고 돌보는 데 필요한 정보 글 모음.">
+<link rel="canonical" href="https://thekflora.com/blog/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="더케이플로라">
+<meta property="og:title" content="꽃 이야기 · 더케이플로라 · 세종시 고운동 꽃집">
+<meta property="og:description" content="세종시 고운동 꽃집 더케이플로라의 꽃 이야기. 꽃다발 오래 보는 법 등 꽃을 고르고 돌보는 데 필요한 정보 글 모음.">
+<meta property="og:url" content="https://thekflora.com/blog/">
+<meta property="og:image" content="https://thekflora.com/img/hero-2.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="bar">
+  <nav class="nav" id="nav" aria-label="메뉴">
+    <a href="../">About</a>
+    <a href="../atelier/">Atelier</a>
+    <a href="../collection/">Collection</a>
+    <a href="../space/">Space &amp; Kits</a>
+    <a href="../season/">Season</a>
+    <a href="../care/">Care</a>
+  </nav>
+  <a class="mark" href="../" aria-label="더케이플로라 첫 화면">The K Flora</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <a class="btn" href="https://map.naver.com/p/entry/place/1669992874?c=17.92,0,0,0,dh&amp;placePath=%2Fticket%3FbookmarkId%3D3998142924%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612031013%26locale%3Dko%26svcName%3Dmap_pcv5" target="_blank" rel="noopener">예약 · 주문</a>
+</header>
+
+<main id="main">
+  <section class="page-head" aria-labelledby="page-title">
+    <h1 id="page-title" class="page-title">꽃 이야기</h1>
+    <p class="page-lead">세종시 고운동 꽃집 더케이플로라가 쓰는 꽃 이야기입니다. 꽃을 고르고 오래 보는 데 필요한 정보를 적습니다.</p>
+  </section>
+
+  <section class="page-body" aria-label="글 목록">
+    <ul class="post-list">
+      <!-- 새 글은 이 줄 바로 아래에 li 한 개씩 더한다(맨 위가 최신) -->
+      <li><time datetime="2026-12-05">2026-12-05</time><h2><a href="2026-12-05-keep-bouquet-fresh.html">꽃다발 오래 보관하는 법, 집에서 바로 하는 다섯 가지</a></h2><p>꽃다발을 받은 날부터 오래 보는 방법. 줄기 자르기, 물 갈기, 두는 곳, 시든 꽃 빼기까지 집에서 바로 할 수 있는 순서로 정리했습니다.</p></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot-mark">The K Flora</p>
+  <nav class="foot-nav" aria-label="바닥 메뉴">
+    <a href="../">About</a><a href="../atelier/">Atelier</a><a href="../collection/">Collection</a><a href="../space/">Space &amp; Kits</a><a href="../season/">Season</a><a href="../care/">Care</a><a href="../blog/">꽃 이야기</a><a href="https://map.naver.com/p/entry/place/1669992874?c=17.92,0,0,0,dh&amp;placePath=%2Fticket%3FbookmarkId%3D3998142924%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612031013%26locale%3Dko%26svcName%3Dmap_pcv5" target="_blank" rel="noopener">Reservation</a>
+  </nav>
+  <p class="foot-info">세종시 고운동 꽃집 더케이플로라 · <span class="t">세종특별자치시 마음안1로 155</span> <span class="t">성진프라자 1층 101호</span> · <a href="tel:+82-507-1362-5864">0507-1362-5864</a></p>
+  <p class="foot-legal">© 2026 더케이플로라</p>
+</footer>
+
+<script>
+/* 휴대폰 · 태블릿에서만 메뉴를 접는다(누르면 열림 · 움직임 없음) */
+(function () {
+  var bar = document.querySelector('.bar'), btn = document.querySelector('.menu-btn');
+  if (!bar || !btn) return;
+  document.documentElement.classList.add('js');
+  btn.addEventListener('click', function () {
+    var open = bar.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Close' : 'Menu';
+  });
+})();
+</script>
+</body>
+</html>
