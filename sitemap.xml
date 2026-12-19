@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://thekflora.com/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://thekflora.com/atelier/</loc>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://thekflora.com/blog/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://thekflora.com/blog/2026-12-05-keep-bouquet-fresh.html</loc>
@@ -67,5 +67,13 @@
   <url>
     <loc>https://thekflora.com/blog/2026-12-15-seollal-gift-flowers.html</loc>
     <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://thekflora.com/info.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://thekflora.com/blog/2026-12-19-tulip-meaning.html</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
 </urlset>
